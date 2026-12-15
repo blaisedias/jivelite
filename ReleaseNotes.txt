@@ -1,3 +1,10 @@
+Release 2.1.5
+- fix: make visualisation support for a player explicit in the user interface
+ - add a leading asterisk in player selection menu to indicate which players support visualisation
+ - add a pop up message to indicate to the user that visualisation is not supported for the selected player
+- add support to use shared memory objects for remote players
+   - external programs replicate shared memory objects for remote players.
+- fix: use jiffies_t in src/jive_framework.c
 Release 2.1.4
 - fix: issue 21, volume popup was rendering text in black
 - fix: undefined variable access identified by luacheck
